@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-jose[cryptography]
+passlib[pbkdf2]
+gspread
+google-auth
+openpyxl
+thefuzz
+python-dotenv
