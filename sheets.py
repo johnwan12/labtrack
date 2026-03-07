@@ -22,7 +22,7 @@ load_dotenv()
 
 SPREADSHEET_ID   = os.getenv("SPREADSHEET_ID")
 CREDENTIALS_FILE = os.getenv("CREDENTIALS_FILE", "credentials.json")
-SHEET_INVENTORY  = "template"
+SHEET_INVENTORY  = "Inventory"
 SHEET_USAGE_LOG  = "UsageLog"
 
 SCOPES = [
